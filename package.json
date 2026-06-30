@@ -1,0 +1,28 @@
+{
+  "name": "claude-pr-deep-review",
+  "version": "1.0.0",
+  "description": "Deep PR review skill for Claude Code. Combines code-review, security-review, simplify, test runs, and spec cross-check in a single pass.",
+  "bin": {
+    "claude-pr-deep-review": "bin/install.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "code-review",
+    "security-review",
+    "pull-request",
+    "pr-review",
+    "skill"
+  ],
+  "author": "Daniel Fatunmbi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danolez1/claude-pr-deep-review.git"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "commands/"
+  ]
+}
