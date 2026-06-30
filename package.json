@@ -1,6 +1,6 @@
 {
   "name": "claude-pr-deep-review",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Deep PR review skill for Claude Code. Combines code-review, security-review, simplify, test runs, and spec cross-check in a single pass.",
   "bin": {
     "claude-pr-deep-review": "bin/install.js"
